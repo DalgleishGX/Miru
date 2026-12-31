@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+    <key>UILaunchScreen</key><dict/>
+    <key>NSLocalNetworkUsageDescription</key><string>Pair with Miru Go and browse and play media from your Plex server.</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key><string>com.dalgleishgx.miru.public</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>miru</string>
+            </array>
+        </dict>
+    </array>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>youtube</string>
+        <string>vnd.youtube</string>
+    </array>
+</dict>
+</plist>
